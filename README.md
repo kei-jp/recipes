@@ -112,6 +112,7 @@ The goal is not to collect recipes, but to build reusable cooking knowledge thro
 
 | date | title | document_type | status | rating | servings | link |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | マスタードオイル香るスパイスじゃがいも（標準） | standard | standard |  |  | [open](recipes/spiced-potatoes/standard.md) |
 | 2026-07-19 | 作り置きスパイス味付け卵（標準） | standard | standard |  |  | [open](recipes/spiced-eggs/standard.md) |
 
 #### 履歴・試作
